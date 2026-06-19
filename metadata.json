@@ -1,0 +1,6 @@
+{
+  "name": "Deporte Español para Gor",
+  "description": "An interactive sports game (Football, Tennis, Swimming) designed for Gor to master Spanish verb conjugations (past and future tenses) from Armenian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
